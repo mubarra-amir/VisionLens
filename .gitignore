@@ -1,0 +1,10 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pt
+node_modules/
+dist/
+.env
+.DS_Store
+backend/weights/
